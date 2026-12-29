@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>S2 Performance Badminton Academy · Built to play</title>
+<link rel="icon" href="img/S2-mark.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#08122b;--gold:#e3a511;--panel:#f2b719;--bg:#fffdf8;--soft:#eef2fc;--mute:#44527a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;color:var(--navy);background:var(--bg);line-height:1.45;overflow-x:hidden}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2{font-weight:900;text-transform:uppercase;line-height:1.05}
+h2{font-size:clamp(30px,6vw,64px);margin-bottom:28px}
+h2 em,.gold{color:var(--gold);font-style:normal}
+h3{font-size:20px;font-weight:800;line-height:1.25}
+small{display:block;color:var(--gold);font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+section{padding:clamp(48px,8vw,104px) 20px}
+section>*{max-width:1120px;margin-left:auto;margin-right:auto}
+.soft{background:var(--soft)}
+.hero{position:relative;min-height:100vh;min-height:100svh;padding:0;display:flex;align-items:flex-end;background:var(--navy);overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#08122b55 0,#08122b00 35%,#08122bee 100%)}
+.hero>div{position:relative;z-index:1;width:100%;max-width:1120px;padding:28px 20px 56px;color:#fff}
+.hero img{width:clamp(110px,18vw,190px);margin-bottom:18px}
+.hero h1{font-size:clamp(54px,13vw,150px)}
+.hero h1 span{color:var(--panel);display:block}
+.hero p{font-weight:800;letter-spacing:4px;font-size:clamp(12px,2vw,18px);margin-top:14px;text-transform:uppercase}
+@media(max-aspect-ratio:1/1){.hero{display:block;min-height:0}.hero video{position:static;width:100%;height:auto;aspect-ratio:16/9}
+.hero:after{display:none}.hero>div{padding:24px 20px 40px}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.two p{font-size:22px;font-weight:600}
+.values{display:flex;flex-wrap:wrap;gap:8px 36px;margin-top:40px;border-top:2px solid #08122b22;padding-top:24px;font-size:clamp(21px,3vw,28px);font-weight:800}
+.values span:nth-child(even){color:var(--gold)}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:6px;max-width:640px}
+.pyr div{background:#cddbf9;padding:18px 8px;text-align:center;font-weight:800;font-size:19px;clip-path:polygon(22px 0,calc(100% - 22px) 0,100% 100%,0 100%)}
+.promises{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;margin-top:40px}
+.promises div{border-left:5px solid var(--gold);padding-left:14px}.promises p{color:var(--mute);font-size:14px}
+.steps{list-style:none;display:flex;flex-wrap:wrap;gap:18px;border-top:5px solid var(--gold);padding-top:20px;margin-bottom:40px}
+.steps li{flex:1 1 150px}.steps b{display:block;font-size:28px;font-weight:900}.steps span{color:var(--mute);font-size:14px}
+.tiles{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:900px){.tiles{grid-template-columns:repeat(2,1fr)}.tiles.three{grid-template-columns:repeat(3,1fr)}}
+.tiles video{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--navy);border-radius:12px}
+.tiles figcaption{padding-top:8px;color:var(--mute);font-size:14px}.tiles figcaption b{display:block;color:var(--navy);font-size:20px}
+.path{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;align-items:end}
+.path div{height:var(--h);background:#dbe4fb;padding:14px 10px;display:flex;flex-direction:column;gap:2px}
+.path div:nth-child(2){background:#b9c9f2}.path div:nth-child(3){background:var(--navy);color:#fff}.path div:nth-child(4){background:var(--panel)}
+.path b{font-size:clamp(30px,7vw,72px);font-weight:900;line-height:1.1}.path span{font-weight:600;font-size:clamp(11px,2vw,18px)}
+.path em{font-style:normal;font-weight:800;font-size:clamp(10px,1.6vw,14px)}.path div:nth-child(3) em{color:var(--panel)}
+.founders{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:40px}
+.person{display:grid;grid-template-columns:minmax(130px,40%) 1fr;gap:18px;align-items:start}
+.person img,.coach img{width:100%;border-radius:12px}
+.person p,.coach p{font-size:14px;color:var(--mute);margin-top:9px}
+.stats{display:flex;gap:16px;margin:12px 0}.stats b{display:block;font-size:42px;font-weight:900;color:var(--gold);line-height:1.1}
+.stats span{font-size:12px;font-weight:600;display:block}
+@media(max-width:560px){.person{grid-template-columns:1fr}.person img{max-width:300px}}
+.coachgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
+.coach h3{font-size:26px;margin-top:14px}
+.spot{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:36px;align-items:center}
+.spot img{width:100%;border-radius:12px}.spot h3{font-size:30px}.spot strong{display:block;font-size:24px;font-weight:900;margin-top:14px;line-height:1.3}
+.spot p{color:var(--mute);margin:8px 0 20px}
+.ratings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px;margin-bottom:40px}
+.bars h3 small{display:inline;margin-left:8px}.bars>div{margin-top:14px;font-size:14px;font-weight:600}
+.bars i{display:block;height:12px;border-radius:6px;background:#08122b18;position:relative;overflow:hidden;margin-top:4px}
+.bars i:after{content:"";position:absolute;inset:0 auto 0 0;width:var(--v);background:#55a300;transition:width 1.2s ease .2s}
+.reports{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;align-items:start;max-width:780px}
+.reports figcaption{font-weight:800;font-size:12px;letter-spacing:3px;text-transform:uppercase;margin-bottom:8px}
+.reports img{width:100%;border:1px solid #08122b22}
+.where{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px;text-align:center}
+.where b{font-size:120px;font-weight:900;color:var(--gold);line-height:1.1}.where h3{text-transform:uppercase;letter-spacing:3px;margin-bottom:14px}
+.where p{font-weight:600;margin-top:10px}
+.reel{background:var(--navy);color:#fff}.reel video{width:100%;aspect-ratio:16/9;border-radius:12px}
+.offer ol{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px;margin:36px 0;text-align:center}
+.offer li b{display:inline-grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--gold);font-size:24px;font-weight:900;margin-bottom:10px}
+.offer li:nth-child(even) b{background:var(--navy);color:#fff}.offer li p{color:var(--mute);font-size:14px}
+.need{font-size:clamp(20px,3vw,26px);font-weight:800;border-top:2px solid #08122b22;padding-top:22px}
+footer{background:var(--panel);padding:44px 20px}
+footer>div{max-width:1120px;margin:auto;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.who small{color:var(--navy)}.who strong{display:block;font-size:36px;font-weight:900;margin-bottom:8px;white-space:nowrap}
+.who a{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-weight:800;padding:11px 22px;border-radius:30px;margin-right:8px}
+footer .brand{text-align:center;font-weight:800;font-size:11px;letter-spacing:3px}footer .brand img{width:170px;margin:0 auto 8px}
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease var(--d,0s),transform .7s ease var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+.js .bars.reveal:not(.in) i:after{width:0}
+#music{position:fixed;right:14px;bottom:14px;z-index:5;border:2px solid #fff;border-radius:30px;background:var(--navy);color:#fff;
+font:800 13px Poppins,sans-serif;padding:11px 18px;cursor:pointer}
+#quick{position:fixed;left:14px;bottom:14px;z-index:5;display:flex;gap:8px;transition:opacity .2s}
+#quick summary{list-style:none;cursor:pointer;background:var(--panel);color:var(--navy);border:2px solid #fff;border-radius:30px;
+font-weight:800;font-size:13px;padding:11px 16px}#quick summary::-webkit-details-marker{display:none}
+#quick details{position:relative}
+#quick details div{position:absolute;bottom:calc(100% + 8px);left:0;background:#fff;border-radius:14px;border:1px solid #08122b33;overflow:hidden;min-width:130px}
+#quick details a{display:block;padding:13px 18px;color:var(--navy);text-decoration:none;font-weight:800;font-size:14px}
+#quick details a+a{border-top:1px solid #08122b1a}
+body.at-contact #quick{opacity:0;pointer-events:none}
+@media(max-width:360px){#quick{left:8px;gap:5px}#music{right:8px}#quick summary,#music{font-size:12px;padding:10px 11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<section class="hero"><video class="loop" muted loop autoplay playsinline preload="none" poster="img/hero.jpg" data-src="media/hero.mp4"></video><div><img src="img/S2-logo-white.png" alt="S2 logo">
+<h1>Built <span>to play</span></h1><p>S2 Performance Badminton Academy</p></div></section>
+
+<section><h2>What we <em>stand for</em></h2>
+<div class="two"><div class="reveal"><small>Vision</small><p>Complete players, at every age</p></div>
+<div class="reveal"><small>Mission</small><p>Train skill, movement, fitness. Show progress.</p></div></div>
+<div class="values reveal"><span>Strong basics</span><span>Fit to play</span><span>Smart on court</span><span>Progress you can see</span></div></section>
+
+<section class="soft"><h2>Built from <em>the ground up</em></h2><div class="pyr"><div class="reveal" style="--d:0.45s;width:46%">Match play</div><div class="reveal" style="--d:0.30s;width:64%">Fitness</div><div class="reveal" style="--d:0.15s;width:82%">Movement</div><div class="reveal" style="--d:0.00s;width:100%">Strong basics</div></div><div class="promises"><div class="reveal"><h3>Think while you move</h3><p>Tactics in every session</p></div><div class="reveal"><h3>Train under pressure</h3><p>Match practice when tired</p></div><div class="reveal"><h3>New plan every 8–12 weeks</h3><p>Set goals. Track. Renew.</p></div><div class="reveal"><h3>One method, every coach</h3><p>Same standard, every batch</p></div></div></section>
+
+<section><h2>How we <em>train</em></h2><ol class="steps"><li class="reveal" style="--d:0.00s"><b>Assess</b><span>Find level</span></li><li class="reveal" style="--d:0.12s"><b>Build</b><span>Strong basics</span></li><li class="reveal" style="--d:0.24s"><b>Train</b><span>Skill and fitness</span></li><li class="reveal" style="--d:0.36s"><b>Compete</b><span>Match play</span></li><li class="reveal" style="--d:0.48s"><b>Review</b><span>Show progress</span></li></ol><div class="tiles"><figure class="reveal"><video class="loop" muted loop autoplay playsinline preload="none" poster="img/split-step-F.jpg" data-src="media/split-step-F.mp4"></video><figcaption><b>Split step</b>Hop as they hit. Land ready.</figcaption></figure><figure class="reveal"><video class="loop" muted loop autoplay playsinline preload="none" poster="img/covers-E.jpg" data-src="media/covers-E.mp4"></video><figcaption><b>Who covers what</b>Server: net. Partner: back.</figcaption></figure><figure class="reveal"><video class="loop" muted loop autoplay playsinline preload="none" poster="img/smash-A.jpg" data-src="media/smash-A.mp4"></video><figcaption><b>Smash, drive, tap</b>Keep attacking, keep rotating.</figcaption></figure><figure class="reveal"><video class="loop" muted loop autoplay playsinline preload="none" poster="img/rotation-F.jpg" data-src="media/rotation-F.mp4"></video><figcaption><b>Rotation</b>One attacks, one covers.</figcaption></figure></div></section>
+
+<section class="soft"><h2>Every <em>age</em></h2><div class="tiles three"><figure class="reveal"><video class="loop" muted loop autoplay playsinline preload="none" poster="img/starters-B.jpg" data-src="media/starters-B.mp4"></video><figcaption><b>Young starters</b>First swings</figcaption></figure><figure class="reveal"><video class="loop" muted loop autoplay playsinline preload="none" poster="img/kids-footwork-A.jpg" data-src="media/kids-footwork-A.mp4"></video><figcaption><b>Kids</b>Footwork basics</figcaption></figure><figure class="reveal"><video class="loop" muted loop autoplay playsinline preload="none" poster="img/kids-fitness-B.jpg" data-src="media/kids-fitness-B.mp4"></video><figcaption><b>Kids</b>Footwork and fitness</figcaption></figure><figure class="reveal"><video class="loop" muted loop autoplay playsinline preload="none" poster="img/advanced-A.jpg" data-src="media/advanced-A.mp4"></video><figcaption><b>Advanced kids</b>Reaction</figcaption></figure><figure class="reveal"><video class="loop" muted loop autoplay playsinline preload="none" poster="img/adults-reaction-C.jpg" data-src="media/adults-reaction-C.mp4"></video><figcaption><b>Adults</b>Reaction drill</figcaption></figure><figure class="reveal"><video class="loop" muted loop autoplay playsinline preload="none" poster="img/adults-match-D.jpg" data-src="media/adults-match-D.mp4"></video><figcaption><b>Adults</b>Match play</figcaption></figure></div></section>
+
+<section><h2>The competitive <em>pathway</em></h2>
+<div><h3 style="margin-bottom:24px">We have trained players <span class="gold">at every stage</span>, on the road to state and national level</h3><div class="path"><div class="reveal" style="--d:0.00s;--h:150px"><b>U9</b><span>Under 9</span><em>✓ Players trained</em></div><div class="reveal" style="--d:0.18s;--h:205px"><b>U13</b><span>Under 13</span><em>✓ Players trained</em></div><div class="reveal" style="--d:0.36s;--h:260px"><b>U15</b><span>Under 15</span><em>✓ Players trained</em></div><div class="reveal" style="--d:0.54s;--h:315px"><b>SR</b><span>Senior</span><em>✓ Players trained</em></div></div></div></section>
+
+<section class="soft"><h2>The <em>founders</em></h2><div class="founders"><article class="person reveal"><img src="img/coach-01.jpg" alt="Srirangarajan" loading="lazy" width="640" height="800"><div><small>Head coach · Co-founder</small><h3>Srirangarajan</h3><div class="stats"><div><b data-count="15+">15+</b><span>years playing</span></div><div><b data-count="#12">#12</b><span>career-high state rank, Men&#x27;s Singles</span></div></div><p>Represented Karnataka many times in All India tournaments</p><p>Sparring partner to top players, including India&#x27;s current No. 1</p><p>Trained under some of India&#x27;s best coaches for over a decade</p><p>Coaching experience in the UK and India</p><p>Engineering (BIT) · MSc Management, University of Bradford</p></div></article><article class="person reveal"><img src="img/coach-02.jpg" alt="Srinath Chandrasekar" loading="lazy" width="640" height="800"><div><small>Head coach · Co-founder</small><h3>Srinath Chandrasekar</h3><div class="stats"><div><b data-count="18+">18+</b><span>years playing</span></div><div><b data-count="8+">8+</b><span>years coaching</span></div></div><p>Active player, sparring with national and state level players</p><p>Technical advisor for elite players, top Bangalore academies</p><p>IT professional · Fitness coach</p><p>ISSA Strength &amp; Conditioning Coach</p><p>PSB-certified badminton coach</p><p>BWF Coach Education Level 1 (online component)</p></div></article></div></section>
+<section><h2>The <em>coaches</em></h2><div class="coachgrid"><article class="coach reveal"><img src="img/coach-03.jpg" alt="Shreyas" loading="lazy" width="640" height="800"><h3>Shreyas</h3><small>Competitive Squad Coach</small><p>State-level player, ranked in Under-19</p><p>Multiple college and state-level titles</p><p>Played for St. Joseph&#x27;s University</p><p>3+ years coaching, 30+ students</p><p>Playing since the age of six</p></article><article class="coach reveal"><img src="img/coach-04.jpg" alt="Vasanth" loading="lazy" width="640" height="800"><h3>Vasanth</h3><small>Player Development Coach</small><p>4+ years coaching, active player</p><p>Coaches kids and adults</p><p>Trains competitive players</p><p>Focus on fitness and winning mindset</p></article><article class="coach reveal"><img src="img/coach-05.jpg" alt="Jagan TT" loading="lazy" width="640" height="800"><h3>Jagan TT</h3><small>Performance Coach</small><p>4+ years coaching, active player</p><p>Coaches kids and adults</p><p>Trains competitive players</p><p>Focus on technique and discipline</p></article></div></section>
+<section class="soft"><div class="spot"><div class="reveal"><img src="img/senior-01.jpg" alt="Sudhakar Rai" loading="lazy" width="900" height="1190"></div><div class="reveal"><h2>Senior spotlight</h2><h3>Sudhakar Rai</h3><small>Senior · Masters player</small><strong>Champion, ECA-ACE Half Smash Cup 2026</strong><p>Also a trophy at the Golden Masters Badminton Tournament 2026</p><img src="img/senior-02.jpg" alt="Sudhakar Rai" loading="lazy" width="880" height="600"></div></div></section>
+
+<section><h2>Progress you <em>can see</em></h2><div class="ratings"><div class="bars reveal"><h3>Kids skills <small>Sample</small></h3><div><span>Attitude</span><i style="--v:100%"></i></div><div><span>Movement</span><i style="--v:80%"></i></div><div><span>Racket skills</span><i style="--v:60%"></i></div><div><span>Game skills</span><i style="--v:60%"></i></div></div><div class="bars reveal"><h3>Adult skills <small>Sample</small></h3><div><span>Technique</span><i style="--v:60%"></i></div><div><span>Movement and defence</span><i style="--v:80%"></i></div><div><span>Game sense</span><i style="--v:60%"></i></div><div><span>Fitness</span><i style="--v:80%"></i></div></div></div><div class="reports"><figure><figcaption>Kids · sample report</figcaption><img src="img/report-kids.jpg" alt="Sample kids progress report" loading="lazy"></figure><figure><figcaption>Adults · sample report</figcaption><img src="img/report-adult.jpg" alt="Sample adults progress report" loading="lazy"></figure></div></section>
+
+<section class="soft"><h2>Where we <em>coach</em></h2><div class="where"><div class="reveal"><b data-count="2">2</b><h3>Apartments</h3><p>SNN Raj Grandeur</p><p>TVS Emerald Jardin</p></div><div class="reveal"><b data-count="2">2</b><h3>Coaching centres</h3><p>RSA Sports Academy, Bannerghatta Road</p><p>Sportzone+ Badminton Centre, Sarjapur Road</p></div><div class="reveal"><b data-count="1">1</b><h3>School</h3><p>Saandeepani Academy</p></div></div></section>
+
+<section class="reel"><h2>Watch our <em>players</em></h2><video id="reel" controls playsinline preload="none" poster="img/reel.jpg" src="media/reel.mp4"></video></section>
+
+<section class="offer"><small>Let's build it together</small><h2>You give the slots.<br><em>We do the rest.</em></h2>
+<div><h3>For courts ready to start a badminton academy</h3><ol><li class="reveal" style="--d:0.0s"><b>1</b><h3>Students</h3><p>We bring them in</p></li><li class="reveal" style="--d:0.1s"><b>2</b><h3>Marketing</h3><p>We promote it</p></li><li class="reveal" style="--d:0.2s"><b>3</b><h3>Coaching</h3><p>Our team trains</p></li><li class="reveal" style="--d:0.3s"><b>4</b><h3>Tournaments</h3><p>In-house and inter-academy</p></li><li class="reveal" style="--d:0.4s"><b>5</b><h3>Exposure</h3><p>Players get to compete and grow</p></li></ol>
+<p class="need">All we need from you: <span class="gold">your training slots</span></p></div></section>
+
+<footer><div><div class="who"><small>Ranga</small><strong>96060 85011</strong><a href="tel:+919606085011">Call</a><a href="https://wa.me/919606085011" target="_blank" rel="noopener">WhatsApp</a></div><div class="who"><small>Srinath</small><strong>97398 55968</strong><a href="tel:+919739855968">Call</a><a href="https://wa.me/919739855968" target="_blank" rel="noopener">WhatsApp</a></div><div class="brand"><img src="img/S2-mark.png" alt="S2">PERFORMANCE BADMINTON ACADEMY<br>BUILT TO PLAY</div></div></footer>
+<nav id="quick" aria-label="Contact us"><details name="contact"><summary>Call</summary><div><a href="tel:+919606085011">Ranga</a><a href="tel:+919739855968">Srinath</a></div></details><details name="contact"><summary>WhatsApp</summary><div><a href="https://wa.me/919606085011" target=_blank rel=noopener>Ranga</a><a href="https://wa.me/919739855968" target=_blank rel=noopener>Srinath</a></div></details></nav>
+<button id="music" type="button" aria-pressed="false">♪ Play music</button>
+<audio id="track" src="media/music.m4a" loop preload="none"></audio>
+<script>
+document.documentElement.classList.add('js');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const shown = new IntersectionObserver(es => es.forEach(x => {
+  if (!x.isIntersecting) return;
+  x.target.classList.add('in'); shown.unobserve(x.target);
+  x.target.querySelectorAll('[data-count]').forEach(el => {
+    const m = el.dataset.count.match(/^(\D*)(\d+)(.*)$/); if (!m || still) return;
+    const t0 = performance.now(), tick = t => {
+      const k = Math.min(1, (t - t0) / 1200);
+      el.textContent = m[1] + Math.round(m[2] * k) + m[3];
+      if (k < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  });
+}), {threshold: .15});
+document.querySelectorAll('.reveal').forEach(el => shown.observe(el));
+// loops load and play only while on screen
+const playing = new IntersectionObserver(es => es.forEach(x => {
+  const v = x.target;
+  if (!x.isIntersecting) return v.pause();
+  if (!v.src) v.src = v.dataset.src;
+  if (still) v.controls = true; else v.play().catch(() => v.controls = true);
+}), {threshold: .25});
+const track = document.getElementById('track'), button = document.getElementById('music');
+track.volume = .7;
+const label = () => { const on = !track.paused; button.textContent = on ? '❚❚ Pause music' : '♪ Play music'; button.setAttribute('aria-pressed', on); };
+button.onclick = () => track.paused ? track.play() : track.pause();       // browsers only allow sound after a tap
+track.onpause = label;
+const reel = document.getElementById('reel');          // never two sounds at once
+track.onplay = () => { reel.pause(); label(); };
+reel.onplay = () => track.pause();
+document.addEventListener('visibilitychange', () => { if (document.hidden) track.pause(); });
+// the footer has its own buttons, so the pinned ones step aside there
+new IntersectionObserver(es => document.body.classList.toggle('at-contact', es[0].isIntersecting), {threshold: .5})
+  .observe(document.querySelector('footer'));
+document.addEventListener('click', e => document.querySelectorAll('#quick details[open]').forEach(d => d.contains(e.target) || d.removeAttribute('open')));
+const phone = matchMedia('(max-aspect-ratio: 1/1)').matches;
+document.querySelectorAll('video.loop').forEach(v => {
+  if (still) v.removeAttribute('autoplay');       // reduced motion: poster until the visitor presses play
+  if (phone && v.dataset.srcMobile) { v.dataset.src = v.dataset.srcMobile; v.poster = v.dataset.posterMobile; }
+  playing.observe(v);
+});
+</script></body></html>
